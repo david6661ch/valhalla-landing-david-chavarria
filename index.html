@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio | Valhalla</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-bs-theme="dark">
+    <header id="home">
+        <nav class="navbar navbar-expand-md">
+            <div class="container-fluid">
+                <p class="navbar-brand">VALHALLA</p>
+                <button 
+                    class="navbar-toggler" 
+                    type="button"
+                    data-bs-toggle="collapse"
+                    data-bs-target="#menu"
+                    aria-controls="menu"
+                    aria-expanded="false"
+                    aria-label="Menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="menu">
+                    <ul class="navbar-nav">
+                        <li class="nav-item"><a class="nav-link" href="#home">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#about">Nosotros</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#services">Cómo funciona</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#faq">Preguntas frecuentes</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonios</a></li>
+                        <li class="nav-item"><a class="nav-link" href="#pricing">Precios</a></li>
+                    </ul>
+                </div>
+            </div>
+
+        </nav>
+    </header>
+    <main>
+        <section>
+            <div class="text-center">
+                <h1><span class="resaltado">Soluciones inteligentes para hacer crecer</span> tu negocio en linea</h1>
+                <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable</p>
+            </div>
+            <div class="d-flex flex-column flex-md-row justify-content-center">
+                <input class="py-2 px-4" type="email" pattern=".+@example\.com" placeholder="tucorreo@ejemplo.com">
+                <input type="submit" value="Regístrate" class="btn py-2 px-4"></input>
+            </div>
+        </section>
+        <section id="about">
+            <div class="col-12 col-md-6">
+                <p class="etiqueta">Nosotros</p>
+                <h2>El mejor lugar para auditar tu software</h2>
+                <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
+                <div class="btn">
+                    <a href="#services">Conoce más</a>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-right" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M1 8a.5.5 0 0 1 .5-.5h11.793l-3.147-3.146a.5.5 0 0 1 .708-.708l4 4a.5.5 0 0 1 0 .708l-4 4a.5.5 0 0 1-.708-.708L13.293 8.5H1.5A.5.5 0 0 1 1 8"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="col-12 col-md-6"><img id="img" src="assets/img/img-about.webp" alt="Imagen decorativa"></div>
+        </section>
+        <section id="services" class="gap-2 d-flex flex-column flex-md-row mx-4">
+            <div>
+                <p class="etiqueta">Cómo funciona</p>
+                <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+                <p>Startups, agencias y áreas de TI confían en nosotros para mantener su software sano mientras crecen.</p>
+            </div>
+            <div>
+                <ul class="list-unstyled">
+                    <li class="d-flex gap-2">
+                        <div class="icono">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-activity" viewBox="0 0 16 16">
+                                <path fill-rule="evenodd" d="M6 2a.5.5 0 0 1 .47.33L10 12.036l1.53-4.208A.5.5 0 0 1 12 7.5h3.5a.5.5 0 0 1 0 1h-3.15l-1.88 5.17a.5.5 0 0 1-.94 0L6 3.964 4.47 8.171A.5.5 0 0 1 4 8.5H.5a.5.5 0 0 1 0-1h3.15l1.88-5.17A.5.5 0 0 1 6 2"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Publicación</h3>
+                            <p>Planea, revisa y publica cada versión con controles de calidad automáticos</p>
+                        </div>
+                    </li>
+                    <li class="d-flex gap-2">
+                        <div class="icono">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-pie-chart" viewBox="0 0 16 16">
+                                <path d="M7.5 1.018a7 7 0 0 0-4.79 11.566L7.5 7.793zm1 0V7.5h6.482A7 7 0 0 0 8.5 1.018M14.982 8.5H8.207l-4.79 4.79A7 7 0 0 0 14.982 8.5M0 8a8 8 0 1 1 16 0A8 8 0 0 1 0 8"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Analítica</h3>
+                            <p>Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.</p>
+                        </div>
+                    </li>
+                    <li class="d-flex gap-2">
+                        <div class="icono">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-command" viewBox="0 0 16 16">
+                                <path d="M3.5 2A1.5 1.5 0 0 1 5 3.5V5H3.5a1.5 1.5 0 1 1 0-3M6 5V3.5A2.5 2.5 0 1 0 3.5 6H5v4H3.5A2.5 2.5 0 1 0 6 12.5V11h4v1.5a2.5 2.5 0 1 0 2.5-2.5H11V6h1.5A2.5 2.5 0 1 0 10 3.5V5zm4 1v4H6V6zm1-1V3.5A1.5 1.5 0 1 1 12.5 5zm0 6h1.5a1.5 1.5 0 1 1-1.5 1.5zm-6 0v1.5A1.5 1.5 0 1 1 3.5 11z"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3>Acompañamiento</h3>
+                            <p>Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section id="faq">
+            <div>
+                <article>
+                    <h3>¿Cómo me registro en el servicio? </h3>
+                    <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
+                </article>
+                <article>
+                    <h3>¿Qué debo preparar antes de empezar?</h3>
+                    <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
+                </article>
+                <article>
+                    <h3>¿Mi empresa necesita un equipo técnico propio?</h3>
+                    <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
+                </article>
+            </div>
+            <div>
+                <div>
+                    <h2>¿Cómo podemos ayudarte?</h2>
+                    <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
+                </div>
+                <div>
+                    <input class="py-2 px-4" type="email" pattern=".+@example\.com" placeholder="tucorreo@ejemplo.com">
+                    <input type="submit" value="Regístrate" class="btn py-2 px-4"></input>  
+                </div>
+            </div>
+        </section>
+        <section id="testimonials">
+            <h2>Lo que dicen nuestros clientes</h2>
+            <div>
+                <div>
+                    <h3>Amelia Ortiz</h3>
+                    <p class="cargo">Gerente general</p>
+                    <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
+                </div>
+                <div>
+                    <h3>Jacobo Restrepo</h3>
+                    <p class="cargo">CTO</p>
+                    <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
+                </div>
+                <div>
+                    <h3>Mariana Quintero</h3>
+                    <p class="cargo">Lider de producto</p>
+                    <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div>
+            <p>&copy; 2026 Valhalla. Todos los derechos reservados.</p>
+        </div>
+        <div>
+            <ul class="list-unstyled">
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#testimonial">Testimonios</a></li>
+                <li><a href="#home">
+                    Volver arriba 
+                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
+                        <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/>
+                    </svg></a></li>
+            </ul>
+        </div>
+        <div>
+
+        </div>
+        
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>
+</body>
+</html>
