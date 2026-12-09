@@ -86,3 +86,6 @@ summary>svg{
 footer{
     background-color: var(--color-footer);
 }
+.enlaces-footer{
+    text-decoration: none;
+}

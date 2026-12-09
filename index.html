@@ -45,13 +45,13 @@
                 <h1><span class="resaltado">Soluciones inteligentes para hacer crecer</span> tu negocio en linea</h1>
                 <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable</p>
             </div>
-            <div class="d-flex flex-column flex-md-row justify-content-center">
+            <form class="d-flex flex-column flex-md-row justify-content-center">
                 <input class="py-2 px-4" type="email" pattern=".+@example\.com" placeholder="tucorreo@ejemplo.com">
-                <input type="submit" value="Regístrate" class="btn py-2 px-4"></input>
-            </div>
+                <input type="submit" value="Regístrate" class="btn py-2 px-4">
+            </form>
         </section>
         <section class="row align-items-center px-5" id="about">
-            <div class="col-12 col-md-6">
+            <div class="col-12 col-md-8">
                 <p class="etiqueta">Nosotros</p>
                 <h2>El mejor lugar para auditar tu software</h2>
                 <p>Combinamos revisiones humanas y herramientas automáticas para encontrar errores, vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos concretos para corregir.</p>
@@ -62,7 +62,7 @@
                     </svg>
                 </div>
             </div>
-            <div class="col-12 col-md-6"><img id="img" src="assets/img/img-about.webp" alt="Imagen decorativa"></div>
+            <div class="col-12 col-md-4"><img id="img" src="assets/img/img-about.webp" alt="Imagen decorativa"></div>
         </section>
         <section id="services" class="gap-2 d-flex flex-column flex-md-row mx-4">
             <div>
@@ -143,10 +143,10 @@
                     <h2>¿Cómo podemos ayudarte?</h2>
                     <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
                 </div>
-                <div>
+                <form>
                     <input class="py-2 px-4" type="email" pattern=".+@example\.com" placeholder="tucorreo@ejemplo.com">
-                    <input type="submit" value="Regístrate" class="btn py-2 px-4"></input>  
-                </div>
+                    <input type="submit" value="Regístrate" class="btn py-2 px-4">
+                </form>
             </div>
         </section>
         <section id="testimonials">
@@ -170,16 +170,16 @@
             </div>
         </section>
     </main>
-    <footer>
+    <footer class="container-fluid d-flex flex-column flex-md-row justify-content-between p-4">
         <div>
             <p>&copy; 2026 Valhalla. Todos los derechos reservados.</p>
         </div>
         <div>
             <ul class="list-unstyled">
-                <li><a href="#about">Nosotros</a></li>
-                <li><a href="#services">Servicios</a></li>
-                <li><a href="#testimonial">Testimonios</a></li>
-                <li><a href="#home">
+                <li><a class="enlaces-footer" href="#about">Nosotros</a></li>
+                <li><a class="enlaces-footer" href="#services">Servicios</a></li>
+                <li><a class="enlaces-footer" href="#testimonial">Testimonios</a></li>
+                <li><a class="enlaces-footer" href="#home">
                     Volver arriba 
                     <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up" viewBox="0 0 16 16">
                         <path fill-rule="evenodd" d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5"/>
