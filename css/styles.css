@@ -29,7 +29,9 @@ p{
 .resaltado{
     color: var(--color-accent)
 }
-
+img{
+    max-width: 100%;
+}
 section{
     padding: 5rem 1rem
 }
@@ -67,7 +69,19 @@ input{
     background-color: var(--color-accent);
     border-radius: 2rem;
 }
+summary{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    cursor: pointer;
+    padding: 1.5rem 3rem;
+    border-bottom: 1.5px var(--color-surface) solid;
+}
+summary>svg{
+    color: var(--color-accent);
 
+}
 
 footer{
     background-color: var(--color-footer);

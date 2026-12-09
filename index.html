@@ -32,7 +32,7 @@
                         <li class="nav-item"><a class="nav-link" href="#services">Cómo funciona</a></li>
                         <li class="nav-item"><a class="nav-link" href="#faq">Preguntas frecuentes</a></li>
                         <li class="nav-item"><a class="nav-link" href="#testimonials">Testimonios</a></li>
-                        <li class="nav-item"><a class="nav-link" href="#pricing">Precios</a></li>
+                        
                     </ul>
                 </div>
             </div>
@@ -50,7 +50,7 @@
                 <input type="submit" value="Regístrate" class="btn py-2 px-4"></input>
             </div>
         </section>
-        <section id="about">
+        <section class="row align-items-center px-5" id="about">
             <div class="col-12 col-md-6">
                 <p class="etiqueta">Nosotros</p>
                 <h2>El mejor lugar para auditar tu software</h2>
@@ -108,22 +108,37 @@
                 </ul>
             </div>
         </section>
-        <section id="faq">
-            <div>
-                <article>
-                    <h3>¿Cómo me registro en el servicio? </h3>
+        <section class="row col-12 g-4 align-items-center" id="faq">
+            <div class="col-12 col-md-6">
+                <details>
+                    <summary>
+                        <h3>¿Cómo me registro en el servicio?</h3> 
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-plus-circle-fill" viewBox="0 0 16 16">
+                            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v3h-3a.5.5 0 0 0 0 1h3v3a.5.5 0 0 0 1 0v-3h3a.5.5 0 0 0 0-1h-3z"/>
+                        </svg>
+                    </summary>
                     <p>Déjanos tu correo y un asesor te contactará en menos de 24 horas.</p>
-                </article>
-                <article>
-                    <h3>¿Qué debo preparar antes de empezar?</h3>
+                </details>
+                <details>
+                    <summary>
+                        <h3>¿Qué debo preparar antes de empezar?</h3>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-plus-circle-fill" viewBox="0 0 16 16">
+                            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v3h-3a.5.5 0 0 0 0 1h3v3a.5.5 0 0 0 1 0v-3h3a.5.5 0 0 0 0-1h-3z"/>
+                        </svg>
+                    </summary>
                     <p>Acceso de lectura a tu repositorio y una breve descripción de tu producto.</p>
-                </article>
-                <article>
-                    <h3>¿Mi empresa necesita un equipo técnico propio?</h3>
+                </details>
+                <details>
+                    <summary>
+                        <h3>¿Mi empresa necesita un equipo técnico propio?</h3> 
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-plus-circle-fill" viewBox="0 0 16 16">
+                            <path d="M16 8A8 8 0 1 1 0 8a8 8 0 0 1 16 0M8.5 4.5a.5.5 0 0 0-1 0v3h-3a.5.5 0 0 0 0 1h3v3a.5.5 0 0 0 1 0v-3h3a.5.5 0 0 0 0-1h-3z"/>
+                        </svg>
+                    </summary>
                     <p>No. Nuestro reporte está pensado para que cualquier persona del negocio entienda las prioridades.</p>
-                </article>
+                </details>
             </div>
-            <div>
+            <div class="col-12 col-md-6">
                 <div>
                     <h2>¿Cómo podemos ayudarte?</h2>
                     <p>Suscríbete a nuestro boletín y recibe novedades sobre seguridad y buenas prácticas.</p>
@@ -136,18 +151,18 @@
         </section>
         <section id="testimonials">
             <h2>Lo que dicen nuestros clientes</h2>
-            <div>
-                <div>
+            <div class="container row">
+                <div class="col-12 col-md-6 col-lg-4">
                     <h3>Amelia Ortiz</h3>
                     <p class="cargo">Gerente general</p>
                     <p>Encontraron en una semana problemas que llevábamos meses sin ver. El reporte fue clarísimo.</p>
                 </div>
-                <div>
+                <div class="col-12 col-md-6 col-lg-4">
                     <h3>Jacobo Restrepo</h3>
                     <p class="cargo">CTO</p>
                     <p>Su revisión nos ayudó a lanzar la nueva versión sin incidentes. Ahora auditamos cada trimestre.</p>
                 </div>
-                <div>
+                <div class="col-12 col-md-6 col-lg-4">
                     <h3>Mariana Quintero</h3>
                     <p class="cargo">Lider de producto</p>
                     <p>Por fin un reporte técnico que todo el equipo entiende. Las prioridades quedaron claras desde el día uno.</p>
