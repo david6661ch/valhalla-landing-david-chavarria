@@ -11,7 +11,9 @@
 
     
 }
-
+header{
+    border-bottom: 1px var(--color-muted) solid;
+}
 body{
     background-color: var(--color-bg);
     color: var(--color-text);
@@ -57,7 +59,7 @@ section{
     color: var(--color-bg);
 }
 input{
-    border-radius: 2rem;
+    border-radius: 999px;
     background-color: transparent;
 }
 .icono>svg{
