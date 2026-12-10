@@ -5,7 +5,7 @@
     --color-footer: #1e293B; /*Pie de página*/
     --color-accent: #d6f98a; /*botones, íconos, etiquetas, título destacado*/
     --color-text: #fff;/*títulos y texto principal*/
-    --color-muted: #8a93a6; /*p+arrafos secundarios*/
+    --color-muted: #8a93a6; /*parrafos secundarios*/
     --color-error: #ff6b6b;/*campo de correo inválid0*/
     --color-accent-rgba: rgba(214, 249, 138, 0.1);
 
@@ -13,6 +13,7 @@
 }
 header{
     border-bottom: 1px var(--color-muted) solid;
+    font-weight: 600;
 }
 body{
     background-color: var(--color-bg);
@@ -80,9 +81,17 @@ summary{
     padding: 1.5rem 3rem;
     border-bottom: 1.5px var(--color-surface) solid;
 }
+summary:hover{
+    color: var(--color-bg);
+    background-color: #d6f98a;
+}
+details{
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 1rem;
+}
 summary>svg{
     color: var(--color-accent);
-
 }
 
 footer{
@@ -90,4 +99,5 @@ footer{
 }
 .enlaces-footer{
     text-decoration: none;
+    color: var(--color-muted);
 }
