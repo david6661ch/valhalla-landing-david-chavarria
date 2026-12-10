@@ -8,6 +8,8 @@
     --color-muted: #8a93a6; /*parrafos secundarios*/
     --color-error: #ff6b6b;/*campo de correo inválid0*/
     --color-accent-rgba: rgba(214, 249, 138, 0.1);
+
+    --border: 999px
 }
 header{
     border-bottom: 1px var(--color-muted) solid;
@@ -18,8 +20,41 @@ body{
     color: var(--color-text);
 
 }
+.navbar-brand{
+    font-weight: 700;
+    font-size: 2rem;
+}
 h1{
     font-weight: 700;
+}
+
+.subscribe-form{
+    position: relative;
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+.campo-correo{
+    width: 100%;
+    height: 48px;
+    border: 1px solid var(--color-muted);
+    border-radius: var(--border);
+    background-color: transparent;
+    color: var(--color-text);
+    padding: 0 130px 0 1rem;
+    box-sizing: border-box;
+}
+.boton-correo{
+    position: absolute;
+    right: 0;
+    top: 0;
+    height: 100%;
+    border: none;
+    border-radius: var(--border);
+    background-color: var(--color-accent);
+    color: var(--color-bg);
+    padding: 0 1.25rem;
+    cursor: pointer;
 }
 h2{
     font-weight: 600;
@@ -97,9 +132,20 @@ summary>svg{
 footer{
     background-color: var(--color-footer);
 }
+footer>div>p{
+    font-weight: 600;
+    color: var(--color-text)
+}
 .enlaces-footer{
     text-decoration: none;
-    color: var(--color-muted);
+    font-weight: 600;
+    color: var(--color-text);
+    padding: 1rem;
+
+}
+.nav-link:hover,
+.enlaces-footer:hover{
+    color:var(--color-accent)
 }
 .carrusel{
     display: grid;
