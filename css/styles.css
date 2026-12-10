@@ -11,6 +11,9 @@
 
     
 }
+.navbar-brand{
+    font-weight: 600;
+}
 
 body{
     background-color: var(--color-bg);
@@ -86,3 +89,4 @@ summary>svg{
 footer{
     background-color: var(--color-footer);
 }
+
