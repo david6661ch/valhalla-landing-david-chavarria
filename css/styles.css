@@ -9,7 +9,8 @@
     --color-error: #ff6b6b;/*campo de correo inválid0*/
     --color-accent-rgba: rgba(214, 249, 138, 0.1);
 
-    
+    /*medidas*/
+    --border: 999px
 }
 header{
     border-bottom: 1px var(--color-muted) solid;
@@ -88,7 +89,6 @@ summary:hover{
 details{
     text-align: center;
     font-size: 1.5rem;
-    padding: 1rem;
 }
 summary>svg{
     color: var(--color-accent);
@@ -100,4 +100,20 @@ footer{
 .enlaces-footer{
     text-decoration: none;
     color: var(--color-muted);
+}
+.carrusel{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 1.5rem;
+}
+.carrusel .tarjetas{
+    background-color: var(--color-surface);
+    padding: 2rem;
+    border-radius: 2rem;
+}
+
+.d-flex>svg{
+    color: var(--color-surface);
+    background-color: var(--color-accent);
+    padding:1rem
 }
